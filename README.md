@@ -1,2 +1,2 @@
-# Data-Analysis-Website
+# Data-Analysis-App
 Creating Website Used for Data analysis Using AI
